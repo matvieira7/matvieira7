@@ -1,3 +1,37 @@
+<div align="center">
+
+[![🇺🇸 English](https://img.shields.io/badge/EN-English-2ea44f?style=for-the-badge)](#english)
+[![🇧🇷 Português](https://img.shields.io/badge/PT--BR-Portugu%C3%AAs-6e7781?style=for-the-badge)](#português)
+
+</div>
+
+## English
+
+# 👋 Hi, I'm Matheus Vieira!
+
+IT intern at **Salute Emergências Médicas** since December 2025 and a **Data Structures mentor**. I'm pursuing a technologist degree in **Multiplatform Software Development at FATEC Indaiatuba** (expected December 2027) and hold a technical degree in **Systems Development from ETEC**.
+
+### 💻 Tech Stack
+
+- **Languages:** JavaScript, Python, Java, TypeScript
+- **Frameworks & Libraries:** React, React Native, Node.js, Spring Boot
+- **Databases:** SQL, MySQL, MongoDB
+- **Tools & Practices:** Git/GitHub, REST APIs, Docker
+
+### 🎓 Recent Bootcamps
+
+- **AWS Cybersecurity** — DIO (Dec 2026)
+- **Santander Cybersecurity** — DIO (Dec 2026)
+
+### 📫 Contact
+
+- LinkedIn: https://www.linkedin.com/in/matheus-vieira-b28b06258
+- GitHub: https://github.com/matvieira7
+
+---
+
+## Português
+
 # 👋 Olá, eu sou o Matheus Vieira!
 
 🎓 Formado no **Ensino Médio Técnico em Desenvolvimento de Sistemas pela ETEC**.
@@ -109,4 +143,5 @@
   </a>
 
 </div>
+
 
